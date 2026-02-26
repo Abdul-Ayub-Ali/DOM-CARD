@@ -1,0 +1,133 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: #f8fafc;
+  min-height: 100vh;
+  padding: 40px;
+}
+
+/* GRID CONTAINER */
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+/* CARD */
+
+.food-card {
+  background: #1e293b;
+  border-radius: 18px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.food-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* IMAGE */
+
+.food-image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
+.food-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* BADGE */
+
+.badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #16a34a;
+  padding: 6px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 20px;
+}
+
+/* CONTENT */
+
+.food-content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.food-title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.restaurant-name {
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+.food-meta {
+  margin-top: 5px;
+}
+
+.food-meta p {
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+.price {
+  font-size: 16px;
+  font-weight: 600;
+  color: #d97706;
+  margin-top: 6px;
+}
+
+/* INGREDIENTS */
+
+.ingredients {
+  margin-top: auto;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+/* BUTTON */
+
+.order-btn {
+  margin-top: 12px;
+  padding: 10px;
+  background: #d97706;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.order-btn:hover {
+  background: #b45309;
+}
+  }
+}
